@@ -1,1 +1,1 @@
-<button onclick="window.location.href='https://2115-27.github.io/react-login-page'" style="background-color: #4CAF50; color: white; padding: 10px 24 px; border: none; border-radius: 4px;  cursor: pointer;">Click here!</button>
+[Click here](https://2115-27.github.io/react-login-page/)
